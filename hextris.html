@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pixel Party | Hextris</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bungee&family=Chakra+Petch:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="game-page">
+  <div class="page-noise"></div>
+  <header class="topbar">
+    <a class="brand" href="index.html">
+      <span class="brand-badge">PP</span>
+      <span>Pixel Party</span>
+    </a>
+    <nav class="nav-links">
+      <a href="games.html">Games</a>
+      <a href="index.html">Home</a>
+    </nav>
+  </header>
+
+  <main class="game-layout">
+    <section class="game-header">
+      <p class="eyebrow">Hextris</p>
+      <h1>Spin the hex and catch matching colors before the lanes overflow.</h1>
+      <p>Use left and right arrow keys or tap the controls. Match a falling block to the outer color of a lane to clear and score.</p>
+    </section>
+
+    <section class="game-panel">
+      <div class="game-meta">
+        <div class="meta-box">
+          <span>Score</span>
+          <strong id="hextrisScore">0</strong>
+        </div>
+        <div class="meta-box">
+          <span>Status</span>
+          <strong id="hextrisStatus">Live</strong>
+        </div>
+        <button class="arcade-btn arcade-btn-primary small-btn" id="resetHextris">Restart</button>
+      </div>
+      <div class="hextris-wrap">
+        <div class="hextris-stage">
+          <div class="hex-core">
+            <span>HEX</span>
+          </div>
+          <div id="hexLaneBoard" class="hex-lane-board" aria-label="Hextris board"></div>
+          <div id="hexFallingPiece" class="hex-falling-piece" aria-hidden="true"></div>
+        </div>
+      </div>
+      <div class="mobile-controls hextris-controls">
+        <div class="mobile-row">
+          <button id="hexLeft">Rotate Left</button>
+          <button id="hexRight">Rotate Right</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="games.js"></script>
+</body>
+</html>
